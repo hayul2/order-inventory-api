@@ -1,0 +1,19 @@
+# Build results
+bin/
+obj/
+
+# SQLite database files created at runtime
+*.db
+*.db-shm
+*.db-wal
+
+# IDE / user files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Test results
+TestResults/
+coverage/
